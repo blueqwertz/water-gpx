@@ -1,0 +1,5 @@
+# nur die Web-App deployen
+*.gpx
+*.tcx
+.water_cache/
+dev_server.py

@@ -16,6 +16,9 @@ env/
 .ruff_cache/
 .pytest_cache/
 
+# Vercel
+.vercel/
+
 # Editors / OS
 .vscode/
 .idea/
