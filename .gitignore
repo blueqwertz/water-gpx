@@ -1,0 +1,23 @@
+# API response cache
+.water_cache/
+
+# Generated outputs
+*_water.gpx
+*_water.tcx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
